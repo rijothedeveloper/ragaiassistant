@@ -118,8 +118,8 @@ def add_pdf_to_chroma(pdf_file, source_name: str) -> int:
 
     ids = [
         make_chunk_id(
-            source_name=chunk["metadata"]["source"],
-            page=chunk["metadata"]["page"],
+            source_name=chunk["metadata"]["source_name"],
+            page=chunk["metadata"]["page_number"],
             chunk_index=chunk["metadata"]["chunk_index"],
             text=chunk["text"]
         )
