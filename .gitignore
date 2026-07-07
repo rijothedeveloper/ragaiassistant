@@ -1,0 +1,52 @@
+# Python-generated files
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables
+.env
+.env
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# FastAPI / local uploads
+uploads/
+media/
+
+# SQLite database
+*.sqlite3
+*.db
+
+# Alembic generated files - usually keep migrations, ignore caches only
+alembic/__pycache__/
+alembic/versions/__pycache__/
